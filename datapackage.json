@@ -181,7 +181,11 @@
         },
         "y": {
           "grid": true,
-          "label": "Suppliers with a location in the country"
+          "label": "Suppliers with a location in the country",
+          "domain": [
+            0,
+            40
+          ]
         },
         "marks": [
           {
