@@ -1,0 +1,247 @@
+{
+  "name": "apple-supplier-list",
+  "title": "Apple's Suppliers by Country, 2013 to 2023",
+  "description": "Where Apple's top suppliers have manufacturing sites (and, from 2022, sites supporting manufacturing), from Apple's yearly supplier lists. China has about 150 of them, as it did a decade ago, while Vietnam has gone from 7 to 35 and India from none to 14. Supplier counts by country for 2013 to 2023, and every listed manufacturing address for 2013 to 2018.",
+  "status": "enriched",
+  "version": "2026.12.0",
+  "keywords": [
+    "Apple supplier list",
+    "Apple suppliers by country",
+    "Apple supply chain China",
+    "Apple suppliers Vietnam",
+    "Apple suppliers India",
+    "Apple manufacturing locations",
+    "iPhone supply chain countries",
+    "Apple supplier facilities",
+    "China plus one Apple",
+    "Apple top 200 suppliers"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "DataHub's compilation (the CSV files) is released under CC0. The facts in it (supplier names, countries, addresses) come from Apple's published supplier lists; Apple's PDFs are not included or relicensed, and this is not an Apple product.",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple, Supplier List (fiscal year 2023, published April 2024)",
+      "path": "https://s203.q4cdn.com/367071867/files/doc_downloads/2024/04/Apple-Supplier-List.pdf"
+    },
+    {
+      "title": "Apple, earlier supplier lists via the Internet Archive (URLs per year in data/lists.csv)",
+      "path": "https://web.archive.org/web/2023/https://www.apple.com/supplier-responsibility/pdf/Apple-Supplier-List.pdf"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "path": "data/supplier-countries-by-year.csv",
+      "name": "supplier-countries-by-year",
+      "title": "Apple's top suppliers by country and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year whose spending the list covers: Apple's fiscal year from the 2018 list on; earlier lists say only spending \"in 2013\" and so on. No list was found for 2015 or 2019."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory as Apple labels it (\"China mainland\" as China, USA as United States, Korea as South Korea); Taiwan and Hong Kong are as Apple gives them (the 2013 list puts two Hong Kong addresses under China)."
+          },
+          {
+            "name": "suppliers",
+            "type": "integer",
+            "description": "Suppliers with at least one location for Apple in the country: a manufacturing location, or from 2022 a site supporting manufacturing. 2013-2018: distinct supplier names with a listed manufacturing address there; 2020 on: Apple's supplier-country rows, once per supplier and country. Suppliers listed only with a headquarters address are left out."
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "suppliers as a percent of the year's supplier-country pairs (the sum over all countries), 1 decimal."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "country"
+        ]
+      }
+    },
+    {
+      "path": "data/lists.csv",
+      "name": "lists",
+      "title": "The supplier lists used",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year whose spending the list covers: Apple's fiscal year from the 2018 list on; earlier lists say only spending \"in 2013\" and so on. No list was found for 2015 or 2019."
+          },
+          {
+            "name": "published",
+            "type": "string",
+            "description": "Edition of the list: the year, or the month printed on it (2017-02, 2018-02)."
+          },
+          {
+            "name": "layout",
+            "type": "string",
+            "description": "facilities: one row per manufacturing address (2013 to 2018); countries: one row per supplier and country (2020 on).",
+            "constraints": {
+              "enum": [
+                "facilities",
+                "countries"
+              ]
+            }
+          },
+          {
+            "name": "suppliers",
+            "type": "integer",
+            "description": "Distinct supplier names with a manufacturing address (facilities layout only); the lists name 200 suppliers, about ten of which have only a headquarters address."
+          },
+          {
+            "name": "facilities",
+            "type": "integer",
+            "description": "Manufacturing addresses listed (facilities layout only), excluding headquarters-only entries."
+          },
+          {
+            "name": "supplier_country_pairs",
+            "type": "integer",
+            "description": "Sum of suppliers over all countries: distinct supplier-country pairs."
+          },
+          {
+            "name": "countries",
+            "type": "integer",
+            "description": "Countries and territories with at least one supplier location."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Where the PDF was retrieved (Internet Archive copy of apple.com, or Apple's investor site). The PDFs are not kept in this repo."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/facilities-2013-2018.csv",
+      "name": "facilities-2013-2018",
+      "title": "Every listed manufacturing address, 2013 to 2018",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year whose spending the list covers: Apple's fiscal year from the 2018 list on; earlier lists say only spending \"in 2013\" and so on. No list was found for 2015 or 2019."
+          },
+          {
+            "name": "supplier",
+            "type": "string",
+            "description": "Supplier name as Apple lists it that year."
+          },
+          {
+            "name": "address",
+            "type": "string",
+            "description": "Manufacturing address as Apple lists it (headquarters-only entries are left out)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, normalised (USA and United States as United States; Korea as South Korea)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "vietnam-india",
+      "title": "Vietnam went from 7 of Apple's top suppliers in 2013 to 35 in 2023; India from none to 14",
+      "description": "Number of Apple's listed suppliers with a manufacturing location (from 2022, including sites supporting manufacturing) in each country. India had none in 2013 and 2014. No lists were found for 2015 and 2019, and the list format changed after 2018 (see Method). China, for comparison, is around 150 every year.",
+      "resourceName": "supplier-countries-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Suppliers with a location in the country"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "suppliers",
+            "stroke": "#111827",
+            "filter": [
+              {
+                "field": "country",
+                "eq": "Vietnam"
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "suppliers",
+            "stroke": "#8b929d",
+            "filter": [
+              {
+                "field": "country",
+                "eq": "India"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2023,
+                "v": 35,
+                "label": "Vietnam: 35"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2023,
+                "v": 14,
+                "label": "India: 14"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

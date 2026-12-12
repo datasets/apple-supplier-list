@@ -1,0 +1,10 @@
+year,published,layout,suppliers,facilities,supplier_country_pairs,countries,source_url
+2013,2014,facilities,190,792,403,31,https://web.archive.org/web/20140628034146id_/https://www.apple.com/supplier-responsibility/pdf/Apple_Supplier_List_2014.pdf
+2014,2015,facilities,188,749,378,30,https://web.archive.org/web/20150402173808id_/https://www.apple.com/supplier-responsibility/pdf/Apple_Supplier_List_2015.pdf
+2016,2017-02,facilities,193,761,380,28,https://web.archive.org/web/20170327222645id_/http://images.apple.com/supplier-responsibility/pdf/Apple-Supplier-List.pdf
+2017,2018-02,facilities,192,769,385,27,https://web.archive.org/web/20180412230419id_/https://www.apple.com/supplier-responsibility/pdf/Apple-Supplier-List.pdf
+2018,2019,facilities,191,799,382,28,https://web.archive.org/web/20190315115545id_/https://www.apple.com/supplier-responsibility/pdf/Apple-Supplier-List.pdf
+2020,2021,countries,,,394,30,https://web.archive.org/web/20210602061142id_/https://www.apple.com/supplier-responsibility/pdf/Apple-Supplier-List.pdf
+2021,2022,countries,,,462,33,https://web.archive.org/web/20221003035226id_/https://www.apple.com/supplier-responsibility/pdf/Apple-FY21-Supplier-List.pdf
+2022,2023,countries,,,432,28,https://web.archive.org/web/20230519163116id_/https://www.apple.com/supplier-responsibility/pdf/Apple-Supplier-List.pdf
+2023,2024,countries,,,470,28,https://s203.q4cdn.com/367071867/files/doc_downloads/2024/04/Apple-Supplier-List.pdf
