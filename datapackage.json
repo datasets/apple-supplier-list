@@ -1,7 +1,7 @@
 {
   "name": "apple-supplier-list",
   "title": "Apple's Suppliers by Country, 2013 to 2023",
-  "description": "Where Apple's top suppliers have manufacturing sites (and, from 2022, sites supporting manufacturing), from Apple's yearly supplier lists. In 2023, the latest list here, China had 157 of them, the same as in 2013, while Vietnam had gone from 7 to 35 and India from none to 14. Supplier counts by country for 2013 to 2023, and every listed manufacturing address for 2013 to 2018.",
+  "description": "Vietnam went from hosting 7 of Apple's top suppliers in 2013 to 35 in 2023, and India from none to 14, while China stayed at 157. Suppliers with factories in each country, from Apple's yearly lists, and factory addresses for 2013 to 2018.",
   "status": "enriched",
   "version": "2026.12.0",
   "keywords": [
