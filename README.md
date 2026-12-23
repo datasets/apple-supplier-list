@@ -1,4 +1,4 @@
-Is Apple moving its suppliers out of China? Its own supplier lists show China holding steady: about 150 of Apple's top suppliers had a manufacturing site there in 2023, the same as a decade earlier. What changed is everywhere else. Vietnam went from 7 suppliers to 35, and India from none to 14. This dataset counts, for each year Apple published a list, how many of its listed suppliers have a manufacturing location in each country (from 2022, Apple also includes sites supporting manufacturing). It counts suppliers with a site, not how much they make there.
+Is Apple moving its suppliers out of China? Its own supplier lists show China holding steady: about 150 of Apple's top suppliers had a manufacturing site there in 2023, the same as a decade earlier. What changed is everywhere else. Vietnam went from 7 suppliers to 35, and India from none to 14. The latest list here is for 2023. This dataset counts, for each year Apple published a list, how many of its listed suppliers have a manufacturing location in each country (from 2022, Apple also includes sites supporting manufacturing). It counts suppliers with a site, not how much they make there.
 
 ## What stands out
 
