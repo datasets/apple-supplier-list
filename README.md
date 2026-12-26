@@ -1,8 +1,8 @@
-Is Apple moving its suppliers out of China? Its own supplier lists show China holding steady: about 150 of Apple's top suppliers had a manufacturing site there in 2023, the same as a decade earlier. What changed is everywhere else. Vietnam went from 7 suppliers to 35, and India from none to 14. The latest list here is for 2023. This dataset counts, for each year Apple published a list, how many of its listed suppliers have a manufacturing location in each country (from 2022, Apple also includes sites supporting manufacturing). It counts suppliers with a site, not how much they make there.
+Is Apple moving its suppliers out of China? Its own supplier lists show China holding steady: 157 of Apple's top suppliers had a manufacturing site there in 2023, the same as a decade earlier. What changed is everywhere else. Vietnam went from 7 suppliers to 35, and India from none to 14. The latest list here is for 2023. This dataset counts, for each year Apple published a list, how many of its listed suppliers have a manufacturing location in each country (from 2022, Apple also includes sites supporting manufacturing). It counts suppliers with a site, not how much they make there.
 
 ## What stands out
 
-- **China holds at about 150.** 157 listed suppliers had a manufacturing location in China in 2013 and 157 in 2023. China's share of all supplier-country pairs slipped from 39% to 33%, because the other countries grew.
+- **China is back where it was.** 157 listed suppliers had a manufacturing location in China in 2013 and 157 in 2023. China's share of all supplier-country pairs slipped from 39% to 33%, because the other countries grew.
 - **Vietnam is up five times.** 7 suppliers had a location there in 2013, 14 in 2018 and 35 in 2023, more than South Korea (33) or the United States (26).
 - **India from nothing to 14.** No listed supplier had an Indian manufacturing address in 2013 or 2014; 3 did in 2016, 7 in 2018 and 14 in 2022 and 2023.
 - **Taiwan up, the US flat.** Taiwan rose from 30 suppliers to 48. The United States had 27 in 2013 and 26 in 2023.
